@@ -14,7 +14,7 @@ Some famous POKEMON you search for are:
   - mewtwo,         
   - charmander,    
   - squirtle
-]
+]<br>
 You can search from these....
 
 
