@@ -4,7 +4,6 @@
 
 A small web app that allow you to search any POKEMON by its name.In this project i learn how to use `API`,  `Async/Await` and `try/catch` function.It has a reset button that clear out the search bar.
 Some famous POKEMON you search for are:<br>
-[  
   - pikachu,         
   - eevee,       
   - snorlax,       
@@ -14,7 +13,6 @@ Some famous POKEMON you search for are:<br>
   - mewtwo,         
   - charmander,    
   - squirtle <br>
-]<br>
 You can search from these....
 
 
