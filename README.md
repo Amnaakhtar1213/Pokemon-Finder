@@ -3,7 +3,7 @@
 ##  POKEMON FINDER
 
 A small web app that allow you to search any POKEMON by its name.In this project i learn how to use `API`,  `Async/Await` and `try/catch` function.It has a reset button that clear out the search bar.
-Some famous POKEMON you search for are:
+Some famous POKEMON you search for are:<br>
 [  
   - pikachu,         
   - eevee,       
@@ -13,7 +13,7 @@ Some famous POKEMON you search for are:
   - gengar,         
   - mewtwo,         
   - charmander,    
-  - squirtle
+  - squirtle <br>
 ]<br>
 You can search from these....
 
