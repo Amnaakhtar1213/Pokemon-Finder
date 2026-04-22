@@ -39,6 +39,7 @@ You can search from these....
 
 ##  How to run
 
-[Click here to view the repository](https://github.com/Amnaakhtar1213/Pokemon-Finder.git)
+[Click here to view the repository](https://github.com/Amnaakhtar1213/pokemon-finder.git)
 ```bash
-git clone https://github.com/Amnaakhtar1213/Pokemon-Finder.git
+git clone https://github.com/Amnaakhtar1213/pokemon-finder.git
+
