@@ -53,6 +53,8 @@ Here's take a quick look:
 Here's test yourself via live-demo:
 - [Click here for pokemon-finder live-demo](https://amnaakhtar1213.github.io/pokemon-finder/)
 
+------------------------------------------
+
 ## Clone the Repository 
 ```bash
 git clone https://github.com/Amnaakhtar1213/pokemon-finder.git
